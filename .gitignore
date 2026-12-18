@@ -1,0 +1,12 @@
+data/
+.env*
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.deploy/
+*.xls*
+*.zip
+*.pem
+*.key
+*.log
